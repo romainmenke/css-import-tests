@@ -114,8 +114,8 @@ Sub string matches are fine,
 | [001-core-features/byte-order-mark/001](https://github.com/romainmenke/css-import-tests/tree/main/tests/001-core-features/byte-order-mark/001) | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
 | [001-core-features/byte-order-mark/002](https://github.com/romainmenke/css-import-tests/tree/main/tests/001-core-features/byte-order-mark/002) | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
 | [001-core-features/byte-order-mark/003](https://github.com/romainmenke/css-import-tests/tree/main/tests/001-core-features/byte-order-mark/003) | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
-| [001-core-features/case-sensitivity/001](https://github.com/romainmenke/css-import-tests/tree/main/tests/001-core-features/case-sensitivity/001) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| [001-core-features/case-sensitivity/002](https://github.com/romainmenke/css-import-tests/tree/main/tests/001-core-features/case-sensitivity/002) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| [001-core-features/case-sensitivity/001](https://github.com/romainmenke/css-import-tests/tree/main/tests/001-core-features/case-sensitivity/001) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| [001-core-features/case-sensitivity/002](https://github.com/romainmenke/css-import-tests/tree/main/tests/001-core-features/case-sensitivity/002) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | [001-core-features/case-sensitivity/003](https://github.com/romainmenke/css-import-tests/tree/main/tests/001-core-features/case-sensitivity/003) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | [001-core-features/comments/001](https://github.com/romainmenke/css-import-tests/tree/main/tests/001-core-features/comments/001) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | [001-core-features/comments/002](https://github.com/romainmenke/css-import-tests/tree/main/tests/001-core-features/comments/002) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -138,7 +138,7 @@ Sub string matches are fine,
 | [001-core-features/forwards-compat/001](https://github.com/romainmenke/css-import-tests/tree/main/tests/001-core-features/forwards-compat/001) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | [001-core-features/forwards-compat/002](https://github.com/romainmenke/css-import-tests/tree/main/tests/001-core-features/forwards-compat/002) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | [001-core-features/forwards-compat/003](https://github.com/romainmenke/css-import-tests/tree/main/tests/001-core-features/forwards-compat/003) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| [001-core-features/forwards-compat/004](https://github.com/romainmenke/css-import-tests/tree/main/tests/001-core-features/forwards-compat/004) | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| [001-core-features/forwards-compat/004](https://github.com/romainmenke/css-import-tests/tree/main/tests/001-core-features/forwards-compat/004) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
 | [001-core-features/forwards-compat/005](https://github.com/romainmenke/css-import-tests/tree/main/tests/001-core-features/forwards-compat/005) | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
 | [001-core-features/forwards-compat/006](https://github.com/romainmenke/css-import-tests/tree/main/tests/001-core-features/forwards-compat/006) | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |
 | [001-core-features/forwards-compat/007](https://github.com/romainmenke/css-import-tests/tree/main/tests/001-core-features/forwards-compat/007) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -231,13 +231,13 @@ Sub string matches are fine,
 | [002-sub-features/003-at-layer/018](https://github.com/romainmenke/css-import-tests/tree/main/tests/002-sub-features/003-at-layer/018) | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ |
 | [002-sub-features/003-at-layer/019](https://github.com/romainmenke/css-import-tests/tree/main/tests/002-sub-features/003-at-layer/019) | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
 | [002-sub-features/003-at-layer/020](https://github.com/romainmenke/css-import-tests/tree/main/tests/002-sub-features/003-at-layer/020) | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
-| [002-sub-features/003-at-layer/021](https://github.com/romainmenke/css-import-tests/tree/main/tests/002-sub-features/003-at-layer/021) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| [002-sub-features/003-at-layer/022](https://github.com/romainmenke/css-import-tests/tree/main/tests/002-sub-features/003-at-layer/022) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| [002-sub-features/003-at-layer/023](https://github.com/romainmenke/css-import-tests/tree/main/tests/002-sub-features/003-at-layer/023) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| [002-sub-features/003-at-layer/024](https://github.com/romainmenke/css-import-tests/tree/main/tests/002-sub-features/003-at-layer/024) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| [002-sub-features/003-at-layer/025](https://github.com/romainmenke/css-import-tests/tree/main/tests/002-sub-features/003-at-layer/025) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| [002-sub-features/003-at-layer/026](https://github.com/romainmenke/css-import-tests/tree/main/tests/002-sub-features/003-at-layer/026) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| [002-sub-features/003-at-layer/027](https://github.com/romainmenke/css-import-tests/tree/main/tests/002-sub-features/003-at-layer/027) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| [002-sub-features/003-at-layer/021](https://github.com/romainmenke/css-import-tests/tree/main/tests/002-sub-features/003-at-layer/021) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| [002-sub-features/003-at-layer/022](https://github.com/romainmenke/css-import-tests/tree/main/tests/002-sub-features/003-at-layer/022) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| [002-sub-features/003-at-layer/023](https://github.com/romainmenke/css-import-tests/tree/main/tests/002-sub-features/003-at-layer/023) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| [002-sub-features/003-at-layer/024](https://github.com/romainmenke/css-import-tests/tree/main/tests/002-sub-features/003-at-layer/024) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| [002-sub-features/003-at-layer/025](https://github.com/romainmenke/css-import-tests/tree/main/tests/002-sub-features/003-at-layer/025) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| [002-sub-features/003-at-layer/026](https://github.com/romainmenke/css-import-tests/tree/main/tests/002-sub-features/003-at-layer/026) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| [002-sub-features/003-at-layer/027](https://github.com/romainmenke/css-import-tests/tree/main/tests/002-sub-features/003-at-layer/027) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | [002-sub-features/003-at-layer/028](https://github.com/romainmenke/css-import-tests/tree/main/tests/002-sub-features/003-at-layer/028) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | [002-sub-features/003-at-layer/029](https://github.com/romainmenke/css-import-tests/tree/main/tests/002-sub-features/003-at-layer/029) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
 | [002-sub-features/003-at-layer/030](https://github.com/romainmenke/css-import-tests/tree/main/tests/002-sub-features/003-at-layer/030) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -299,7 +299,7 @@ Sub string matches are fine,
 | [999-irrelevant/url-format/001/default](https://github.com/romainmenke/css-import-tests/tree/main/tests/999-irrelevant/url-format/001/default) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | [999-irrelevant/url-format/001/relative-url](https://github.com/romainmenke/css-import-tests/tree/main/tests/999-irrelevant/url-format/001/relative-url) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | [999-irrelevant/url-fragments/001](https://github.com/romainmenke/css-import-tests/tree/main/tests/999-irrelevant/url-fragments/001) | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ |
-| Total | 171 / 188 | 167 / 188 | 172 / 188 | 155 / 188 | 132 / 188 | 187 / 188 | 139 / 188 |
+| Total | 172 / 188 | 167 / 188 | 172 / 188 | 155 / 188 | 132 / 188 | 187 / 188 | 148 / 188 |
 
 ## Contributing
 
