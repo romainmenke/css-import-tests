@@ -4,6 +4,7 @@ import fsSync from 'node:fs';
 import http from 'node:http';
 import path from 'node:path';
 import postcss from 'postcss';
+import atImport from '../node_modules/argot-css/dist/processor/atImport.js';
 import postcssBundler from '@csstools/postcss-bundler';
 import { bundleAsync as lightningcss } from 'lightningcss';
 import module from 'node:module';
@@ -33,6 +34,7 @@ function index() {
 		<li><a href="./lightningcss.html">lightningcss</a></li>
 		<li><a href="./csstools-postcss-bundler.html">@csstools/postcss-bundler</a></li>
 		<li><a href="./postcss-import.html">postcss-import</a></li>
+		<li><a href="./argot.html">argot</a></li>
 	</ul>
 </body>
 </html>
@@ -123,6 +125,11 @@ export function createServer(testPath, imageWasRequestedCallback, serverErrorCal
 				res.writeHead(200);
 				res.end(html('esbuild', extraClasses));
 				return;
+			case '/argot.html':
+				res.setHeader('Content-type', 'text/html');
+				res.writeHead(200);
+				res.end(html('argot', extraClasses));
+				return;
 			case '/style.css':
 				res.setHeader('Content-type', charset ? `text/css; charset=${charset}` : 'text/css');
 				res.writeHead(200);
@@ -201,6 +208,21 @@ export function createServer(testPath, imageWasRequestedCallback, serverErrorCal
 							})
 
 							res.end(esBundle.outputFiles[0].text);
+						} catch (e) {
+							requestErrorCallback(e);
+
+							res.end('');
+						}
+
+						return;
+					case 'argot':
+						try {
+							const source = path.resolve(...testPath, 'style.css');
+							const result = await postcss([atImport()]).process(await fs.readFile(source, 'utf8'), {
+								from: source,
+							});
+
+							res.end(result.css);
 						} catch (e) {
 							requestErrorCallback(e);
 

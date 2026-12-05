@@ -19,8 +19,9 @@
   },
   "homepage": "https://github.com/romainmenke/css-import-tests#readme",
   "dependencies": {
-    "@csstools/postcss-bundler": "*",
     "@csstools/css-tokenizer": "*",
+    "@csstools/postcss-bundler": "*",
+    "argot-css": "*",
     "esbuild": "*",
     "lightningcss": "*",
     "playwright": "^1.53.0",
