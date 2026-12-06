@@ -5,6 +5,7 @@ import http from 'node:http';
 import path from 'node:path';
 import postcss from 'postcss';
 import atImport from '../node_modules/argot-css/dist/processor/atImport.js';
+import { argotCssParser} from '../node_modules/argot-css/dist/processor/parseStylesheet.js';
 import postcssBundler from '@csstools/postcss-bundler';
 import { bundleAsync as lightningcss } from 'lightningcss';
 import module from 'node:module';
@@ -219,6 +220,7 @@ export function createServer(testPath, imageWasRequestedCallback, serverErrorCal
 						try {
 							const source = path.resolve(...testPath, 'style.css');
 							const result = await postcss([atImport()]).process(await fs.readFile(source, 'utf8'), {
+								parser: argotCssParser,
 								from: source,
 							});
 
